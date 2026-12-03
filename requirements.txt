@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+uproot
+tqdm
+# acquisition only (lab PC)
+RsInstrument
+pyvisa
+pyserial
+ThorlabsPM100

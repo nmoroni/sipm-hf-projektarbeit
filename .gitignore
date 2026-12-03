@@ -1,0 +1,27 @@
+# measurement data and generated output (too large for git)
+*.npz
+*.root
+*.tar.gz
+*.gz
+data/
+results/
+results_LE/
+1pe_windows/
+sptr_results/
+511_kev_events/
+plots/
+
+# generated figures
+*.png
+*.svg
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+._*
+.vscode/
